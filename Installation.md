@@ -1,7 +1,7 @@
 ### Prerequisites
 * [Node.js v18.9.1+](https://nodejs.org/)
 * [TypeScript v4.9.5+](https://www.typescriptlang.org/)
-* Discord server with text channels: bot-alerts, bot-groups, bot-emporium, bot-epics
+* Discord server with text channels named "bot-alerts", "bot-groups", "bot-emporium" and "bot-epics"
 
 ### Installation
 1. Create the new application at the [Discord Developer Portal](https://discord.com/developers/applications/).
