@@ -15,12 +15,12 @@
 
 5. Clone this repository.
 
-6. Rename `config.json.template` to `config.json`. Edit it in a text editor and paste the bot's token. The latter could be grabbed from the "Bot" tab:
+6. Copy `config.json.template` to `config.json`. Edit it in a text editor and paste the bot's token. The latter could be grabbed from the "Bot" tab:
 ![image](https://github.com/rds1983/SlothcordBot/assets/1057289/fc58e517-b9e5-4ea2-a86a-4e3ec54e8ed4)
 
-7. Rename `data.db.template` to `data.db`. That is sqlite database that stores various statistics(deaths/groups/sales/etc).
+7. Copy `data.db.template` to `data.db`. That is sqlite database that stores various statistics(deaths/groups/sales/etc).
 
-8. Rename `usersToCharacters.json.template` to `usersToCharacters.json`. That is map of discord users to their game characters. It is used in personal ratings(such as !mostdeadlyfor).
+8. Copy `usersToCharacters.json.template` to `usersToCharacters.json`. That is map of discord users to their game characters. It is used in personal ratings(such as !mostdeadlyfor).
 
 9. Install dependencies: `npm install`
 
